@@ -1,0 +1,66 @@
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 敏感文档
+requirement.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+
+# 敏感文件
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# 日志
+*.log
+logs/
+
+# 缓存
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Redis & Qdrant
+dump.rdb
+*.db

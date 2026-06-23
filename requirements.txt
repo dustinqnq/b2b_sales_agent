@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+redis
+qdrant-client
+langchain-openai
+pydantic
+langgraph
+matplotlib
+mcp
